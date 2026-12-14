@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+03_本地实测与名场面动效预览/

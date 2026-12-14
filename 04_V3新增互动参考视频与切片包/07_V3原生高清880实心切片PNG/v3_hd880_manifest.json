@@ -1,0 +1,1679 @@
+{
+  "total_pngs": 120,
+  "total_interior_semi_transparent": 0,
+  "all_100pct_solid": true,
+  "median_scale_ratio": 0.852,
+  "max_scale_ratio": 1.077,
+  "groups": {
+    "00_delete_back_and_props": {
+      "bd_04": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\bd_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          272,
+          806
+        ],
+        "scale_ratio": 0.849,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_05": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          292,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "bd_05": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\bd_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          330,
+          814
+        ],
+        "scale_ratio": 0.84,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_06": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          305,
+          738
+        ],
+        "scale_ratio": 0.927,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_07": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          272,
+          767
+        ],
+        "scale_ratio": 0.892,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "bd_06": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\bd_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          368,
+          797
+        ],
+        "scale_ratio": 0.858,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_08": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          477,
+          918
+        ],
+        "scale_ratio": 0.745,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_09": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          449,
+          918
+        ],
+        "scale_ratio": 0.745,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "bd_07": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\bd_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          473,
+          805
+        ],
+        "scale_ratio": 0.85,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "rk_10": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\rk_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          389,
+          920
+        ],
+        "scale_ratio": 0.743,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "prop_curtain_full": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\prop_curtain_full.png",
+        "shape": [
+          560,
+          733
+        ],
+        "raw_trimmed_wh": [
+          863,
+          894
+        ],
+        "scale_ratio": 0.82,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dog_trot_a": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\dog_trot_a.png",
+        "shape": [
+          260,
+          168
+        ],
+        "raw_trimmed_wh": [
+          424,
+          274
+        ],
+        "scale_ratio": 0.613,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dog_trot_b": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\dog_trot_b.png",
+        "shape": [
+          259,
+          168
+        ],
+        "raw_trimmed_wh": [
+          431,
+          279
+        ],
+        "scale_ratio": 0.602,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dog_sit_calm": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\dog_sit_calm.png",
+        "shape": [
+          206,
+          216
+        ],
+        "raw_trimmed_wh": [
+          349,
+          333
+        ],
+        "scale_ratio": 0.649,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dog_lookup_curious": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\dog_lookup_curious.png",
+        "shape": [
+          218,
+          179
+        ],
+        "raw_trimmed_wh": [
+          305,
+          370
+        ],
+        "scale_ratio": 0.715,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "hb_dog_bust_calm": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\hb_dog_bust_calm.png",
+        "shape": [
+          237,
+          201
+        ],
+        "raw_trimmed_wh": [
+          237,
+          201
+        ],
+        "scale_ratio": 1.0,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "hb_dog_bust_lookup": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\hb_dog_bust_lookup.png",
+        "shape": [
+          226,
+          232
+        ],
+        "raw_trimmed_wh": [
+          226,
+          232
+        ],
+        "scale_ratio": 1.0,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "hb_dog_tall_nuzzle": {
+        "file": "07_V3原生高清880实心切片PNG\\00_delete_back_and_props\\hb_dog_tall_nuzzle.png",
+        "shape": [
+          307,
+          409
+        ],
+        "raw_trimmed_wh": [
+          307,
+          409
+        ],
+        "scale_ratio": 1.0,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "01_click1_jiayou": {
+      "jiayou_01": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          292,
+          803
+        ],
+        "scale_ratio": 0.852,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_02": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          287,
+          802
+        ],
+        "scale_ratio": 0.853,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_03": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          288,
+          802
+        ],
+        "scale_ratio": 0.853,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_04": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          287,
+          801
+        ],
+        "scale_ratio": 0.854,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_05": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          286,
+          797
+        ],
+        "scale_ratio": 0.858,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_06": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          289,
+          799
+        ],
+        "scale_ratio": 0.856,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_07": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          287,
+          800
+        ],
+        "scale_ratio": 0.855,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_08": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          286,
+          797
+        ],
+        "scale_ratio": 0.858,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_09": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          294,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_10": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          331,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_11": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          322,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "jiayou_12": {
+        "file": "07_V3原生高清880实心切片PNG\\01_click1_jiayou\\jiayou_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          300,
+          811
+        ],
+        "scale_ratio": 0.843,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "02_click2_qifu": {
+      "qifu_01": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_02": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_03": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_04": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          256,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_05": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          812
+        ],
+        "scale_ratio": 0.842,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_06": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          257,
+          811
+        ],
+        "scale_ratio": 0.843,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_07": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          812
+        ],
+        "scale_ratio": 0.842,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_08": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          812
+        ],
+        "scale_ratio": 0.842,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_09": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_10": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          259,
+          808
+        ],
+        "scale_ratio": 0.847,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_11": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          259,
+          808
+        ],
+        "scale_ratio": 0.847,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "qifu_12": {
+        "file": "07_V3原生高清880实心切片PNG\\02_click2_qifu\\qifu_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          260,
+          811
+        ],
+        "scale_ratio": 0.843,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "03_idle2_cornersquat": {
+      "squat_01": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          389,
+          676
+        ],
+        "scale_ratio": 0.769,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_02": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          388,
+          675
+        ],
+        "scale_ratio": 0.77,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_03": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          387,
+          677
+        ],
+        "scale_ratio": 0.768,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_04": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          387,
+          676
+        ],
+        "scale_ratio": 0.769,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_05": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          387,
+          676
+        ],
+        "scale_ratio": 0.769,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_06": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          389,
+          678
+        ],
+        "scale_ratio": 0.767,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_07": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          389,
+          697
+        ],
+        "scale_ratio": 0.746,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "squat_08": {
+        "file": "07_V3原生高清880实心切片PNG\\03_idle2_cornersquat\\squat_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          392,
+          696
+        ],
+        "scale_ratio": 0.747,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "04_click3_heimingdan": {
+      "blacklist_01": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          292,
+          802
+        ],
+        "scale_ratio": 0.853,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_02": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          293,
+          803
+        ],
+        "scale_ratio": 0.852,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_03": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          299,
+          804
+        ],
+        "scale_ratio": 0.851,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_04": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          301,
+          798
+        ],
+        "scale_ratio": 0.857,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_05": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          304,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_06": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          292,
+          811
+        ],
+        "scale_ratio": 0.843,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_07": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          298,
+          808
+        ],
+        "scale_ratio": 0.847,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_08": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          321,
+          810
+        ],
+        "scale_ratio": 0.844,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_09": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          293,
+          810
+        ],
+        "scale_ratio": 0.844,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_10": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          286,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_11": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          295,
+          810
+        ],
+        "scale_ratio": 0.844,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "blacklist_12": {
+        "file": "07_V3原生高清880实心切片PNG\\04_click3_heimingdan\\blacklist_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          296,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "05_click4_xinpingqihe": {
+      "calm_01": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          305,
+          803
+        ],
+        "scale_ratio": 0.852,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_02": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          305,
+          803
+        ],
+        "scale_ratio": 0.852,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_03": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          331,
+          803
+        ],
+        "scale_ratio": 0.852,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_04": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          341,
+          760
+        ],
+        "scale_ratio": 0.9,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_05": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          310,
+          760
+        ],
+        "scale_ratio": 0.9,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_06": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          280,
+          757
+        ],
+        "scale_ratio": 0.904,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_07": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          317,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_08": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          345,
+          811
+        ],
+        "scale_ratio": 0.843,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_09": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          332,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_10": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          311,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_11": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          319,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "calm_12": {
+        "file": "07_V3原生高清880实心切片PNG\\05_click4_xinpingqihe\\calm_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          304,
+          809
+        ],
+        "scale_ratio": 0.845,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "06_drag_sidewalk_lookback": {
+      "walk_right_01": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          341,
+          728
+        ],
+        "scale_ratio": 0.94,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_02": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          258,
+          735
+        ],
+        "scale_ratio": 0.931,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_03": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          212,
+          734
+        ],
+        "scale_ratio": 0.932,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_04": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          350,
+          711
+        ],
+        "scale_ratio": 0.962,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_05": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          353,
+          701
+        ],
+        "scale_ratio": 0.976,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_06": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          249,
+          779
+        ],
+        "scale_ratio": 0.878,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_07": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          209,
+          745
+        ],
+        "scale_ratio": 0.918,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_08": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          383,
+          738
+        ],
+        "scale_ratio": 0.927,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_09": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          303,
+          743
+        ],
+        "scale_ratio": 0.921,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_10": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          267,
+          807
+        ],
+        "scale_ratio": 0.848,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_11": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          211,
+          804
+        ],
+        "scale_ratio": 0.851,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "walk_right_12": {
+        "file": "07_V3原生高清880实心切片PNG\\06_drag_sidewalk_lookback\\walk_right_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          352,
+          799
+        ],
+        "scale_ratio": 0.856,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "07_feed_dumpling_yummy": {
+      "yummy_01": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_01.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          442,
+          634
+        ],
+        "scale_ratio": 1.06,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_02": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_02.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          540,
+          624
+        ],
+        "scale_ratio": 1.077,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_03": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_03.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          476,
+          628
+        ],
+        "scale_ratio": 1.07,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_04": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_04.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          504,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_05": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_05.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          376,
+          701
+        ],
+        "scale_ratio": 0.959,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_06": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_06.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          485,
+          632
+        ],
+        "scale_ratio": 1.063,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_07": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_07.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          423,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_08": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_08.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          429,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_09": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_09.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          485,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_10": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_10.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          507,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_11": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_11.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          486,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_12": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_12.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          539,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_13": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_13.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          488,
+          625
+        ],
+        "scale_ratio": 1.075,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_14": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_14.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          531,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_15": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_15.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          487,
+          625
+        ],
+        "scale_ratio": 1.075,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_16": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_16.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          539,
+          628
+        ],
+        "scale_ratio": 1.07,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_17": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_17.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          485,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_18": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_18.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          539,
+          629
+        ],
+        "scale_ratio": 1.068,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_19": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_19.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          505,
+          654
+        ],
+        "scale_ratio": 1.028,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_20": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_20.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          508,
+          653
+        ],
+        "scale_ratio": 1.029,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_21": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_21.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          532,
+          653
+        ],
+        "scale_ratio": 1.029,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_22": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_22.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          406,
+          640
+        ],
+        "scale_ratio": 1.05,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_23": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_23.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          415,
+          680
+        ],
+        "scale_ratio": 0.988,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "yummy_24": {
+        "file": "07_V3原生高清880实心切片PNG\\07_feed_dumpling_yummy\\yummy_24.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          402,
+          688
+        ],
+        "scale_ratio": 0.977,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "08_red_oil_dumplings": {
+      "dumpling_01_fall_neutral": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_01_fall_neutral.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dumpling_02_fall_tilt_left": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_02_fall_tilt_left.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dumpling_03_fall_tilt_right": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_03_fall_tilt_right.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dumpling_04_impact_squash": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_04_impact_squash.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dumpling_05_perched_oil": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_05_perched_oil.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "dumpling_06_drag_chopsticks": {
+        "file": "07_V3原生高清880实心切片PNG\\08_red_oil_dumplings\\dumpling_06_drag_chopsticks.png",
+        "shape": [
+          128,
+          128
+        ],
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    },
+    "09_idle1_fig1_fullbody_nodesk": {
+      "idle1_full_open": {
+        "file": "07_V3原生高清880实心切片PNG\\09_idle1_fig1_fullbody_nodesk\\idle1_full_open.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          356,
+          961
+        ],
+        "scale_ratio": 0.712,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "idle1_full_squint": {
+        "file": "07_V3原生高清880实心切片PNG\\09_idle1_fig1_fullbody_nodesk\\idle1_full_squint.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          355,
+          959
+        ],
+        "scale_ratio": 0.713,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "idle1_full_blink": {
+        "file": "07_V3原生高清880实心切片PNG\\09_idle1_fig1_fullbody_nodesk\\idle1_full_blink.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          355,
+          959
+        ],
+        "scale_ratio": 0.713,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      },
+      "idle1_full_anticipation": {
+        "file": "07_V3原生高清880实心切片PNG\\09_idle1_fig1_fullbody_nodesk\\idle1_full_anticipation.png",
+        "shape": [
+          880,
+          880
+        ],
+        "raw_trimmed_wh": [
+          372,
+          959
+        ],
+        "scale_ratio": 0.713,
+        "interior_semi_transparent": 0,
+        "solid_ratio": 1.0
+      }
+    }
+  }
+}
